@@ -8,7 +8,7 @@ interface HeroProps {
 
 const heroContent = {
   dj: {
-    tagline: 'AVAILABLE FOR BOOKINGS · AFRICA',
+    tagline: ' ',
     headline: "I don't\njust read\nthe room — I\nset\nit on fire.",
     subtext: 'Sound architect. Craft curator. 4 years deep in underground Jos.',
     buttonText: 'BOOK A SET →',
@@ -16,7 +16,7 @@ const heroContent = {
     bgColor: 'from-blue-950/40',
   },
   developer: {
-    tagline: 'OPEN TO GRAD ROLES · ATBU CLASS OF 2025',
+    tagline: ' ',
     headline: 'I build\nsystems\nthat\nactually\nwork.',
     subtext: 'Final-year Software Engineering student. Full-stack. Problem-driven.',
     buttonText: 'VIEW PROJECTS →',
@@ -24,7 +24,7 @@ const heroContent = {
     bgColor: 'from-green-950/40',
   },
   technician: {
-    tagline: 'SAME-DAY REPAIR · JOS',
+    tagline: ' ',
     headline: "If it's\nbroken,\nI'll fix it.\nSimple.",
     subtext: 'Phones, laptops, desktops. Fast turnaround. Honest pricing.',
     buttonText: 'GET A QUOTE →',

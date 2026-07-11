@@ -16,14 +16,9 @@ const educationContent = {
         status: 'CURRENT',
       },
       {
-        period: '2022',
-        title: 'Rekordbox DJ Certified',
-        subtitle: 'Pioneer DJ',
-      },
-      {
-        period: '2023',
-        title: 'Event Management Bootcamp',
-        subtitle: 'Manchester Events Academy',
+        period: '2024',
+        title: 'HCIA-Cloud Computing V5.5',
+        subtitle: 'Huawei Certified Associate',
       },
     ],
   },
@@ -37,18 +32,8 @@ const educationContent = {
       },
       {
         period: '2024',
-        title: 'AWS Certified Cloud Practitioner',
-        subtitle: 'Amazon Web Services',
-      },
-      {
-        period: '2024',
-        title: 'Google IT Support Professional',
-        subtitle: 'Google / Coursera',
-      },
-      {
-        period: '2023',
-        title: 'Meta Front-End Developer',
-        subtitle: 'Meta / Coursera',
+        title: 'HCIA-Cloud Computing V5.5',
+        subtitle: 'Huawei Certified Associate',
       },
     ],
   },
@@ -65,11 +50,6 @@ const educationContent = {
         title: 'HCIA-Cloud Computing V5.5',
         subtitle: 'Huawei Certified Associate',
       },
-      {
-        period: '2023',
-        title: 'Diploma in Computer Software Engineering',
-        subtitle: 'Technical Institute',
-      },
     ],
   },
 }
@@ -81,7 +61,7 @@ export default function Education({ role }: EducationProps) {
     <section className="py-20 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-sm text-gray-500 uppercase tracking-widest mb-12">
-          — EDUCATION & CERTS
+        EDUCATION & CERTS
         </div>
 
         <div className="space-y-8">

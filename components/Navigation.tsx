@@ -23,7 +23,7 @@ export default function Navigation({ activeRole, setActiveRole }: NavigationProp
     <nav className="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/95 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <div className="text-2xl font-bold tracking-tight">
-          <span className="text-white">DJ.</span>
+          <span className="text-white">SOLEX.</span>
         </div>
 
         <div className="flex gap-3">

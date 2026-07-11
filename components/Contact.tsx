@@ -27,7 +27,7 @@ const contactContent = {
   },
   technician: {
     heading: 'Fix it today.',
-    subtext: 'Same-day repair in Manchester. Quick quote. Honest pricing.',
+    subtext: 'Same-day repair in jOS. Quick quote. Honest pricing.',
     links: [
       { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
       { label: 'WhatsApp', href: 'https://wa.me/08139438889' },

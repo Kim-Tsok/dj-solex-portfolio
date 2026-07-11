@@ -10,17 +10,14 @@ const statsContent = {
   dj: [
     { number: '4+', label: 'YEARS DJING' },
     { number: '50+', label: 'EVENTS & COLLABS' },
-    { number: '2025', label: 'GRADUATING' },
   ],
   developer: [
     { number: '50+', label: 'PROJECTS' },
     { number: '4+', label: 'YEARS CODING' },
-    { number: '2025', label: 'GRADUATING' },
   ],
   technician: [
     { number: '4+', label: 'YEARS DJING' },
     { number: '50+8', label: 'DEVICES FIXED' },
-    { number: '2025', label: 'GRADUATING' },
   ],
 }
 
