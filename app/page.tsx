@@ -9,7 +9,7 @@ const P = {
     label: 'DJ',
     accent: '#0033FF',
     bg: '#09090f',
-    tagline: "One of the best mixes in J-Town, \nalways shutting down the show.",
+    tagline: "The best mixes in J-Town, \nalways shutting down.",
     sub: 'Sound architect. Craft curator.',
     ctaLabel: 'Book a Set',
     availability: ' ',
@@ -204,7 +204,7 @@ export default function Home() {
             className="font-extrabold text-xl tracking-tight transition-colors duration-500"
             style={{ fontFamily: "'Syne', sans-serif", color: cfg.accent }}
           >
-            DJ.
+            SOLEX.
           </span>
 
           {/* Persona switch */}
@@ -434,7 +434,7 @@ export default function Home() {
                 className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border transition-all duration-200 hover:text-white hover:border-white/40 text-white/50"
                 style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
               >
-                ak@email.com ↗
+                djsolex8@gmail.com ↗
               </a>
               {persona === 'dev' && (
                 <a
