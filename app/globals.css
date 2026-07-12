@@ -163,5 +163,5 @@
 }
 
 body{
-  scroll: smooth;
+  scroll-behavior: smooth;
 }

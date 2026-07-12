@@ -362,7 +362,7 @@ export default function Home() {
                 ['Currently', 'ATBU'],
                 ['Location', 'Jos, Nigeria'],
                 ['Open to', persona === 'dj' ? 'Bookings · Collabs' : persona === 'dev' ? 'Grad roles · Freelance' : 'Repair enquiries · Quotes'],
-                ['Contact', 'ak@email.com'],
+                ['Contact', 'djsolex8@gmail.com'],
               ].map(([label, value]) => (
                 <div key={label} className="flex gap-6 border-b pb-4" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
                   <span className="text-xs text-white/25 w-20 shrink-0 pt-0.5 uppercase tracking-wider" style={{ fontFamily: "'DM Mono', monospace" }}>
@@ -430,7 +430,7 @@ export default function Home() {
 
             <div className="flex flex-col sm:flex-row gap-4 border-t pt-10" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
               <a
-                href="mailto:ak@email.com"
+                href="mailto:djsolex8@gmail.com"
                 className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border transition-all duration-200 hover:text-white hover:border-white/40 text-white/50"
                 style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
               >

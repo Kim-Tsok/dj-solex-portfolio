@@ -3,9 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Akim Kone - DJ, Developer, Technician',
-  description: 'Software engineer by day, DJ by night, and tech problem solver. Manchester-based multi-disciplinary professional.',
-  generator: 'v0.app',
+  title: 'DJ Solex - DJ, Developer, Technician',
+  description: 'A Multi-talented Dj, software engineer and technician. Ranging from fixing devices to coding apps to making people break a move.',
   icons: {
     icon: [
       {
