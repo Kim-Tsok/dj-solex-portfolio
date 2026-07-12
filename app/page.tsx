@@ -31,7 +31,7 @@ const P = {
     contactLine: 'Book the set.',
   },
   dev: {
-    label: 'Developer',
+    label: 'Dev',
     accent: '#00D96A',
     bg: '#060e09',
     tagline: 'I build systems\nthat actually work.',
@@ -77,10 +77,10 @@ const P = {
 
 const WORK = {
   dj: [
-    { n: '01', title: 'Warehouse Noir', meta: 'Mar 2024 · 200 attendees', desc: '3-hour deep house b2b set. Sold out 48 hours after announcement.' },
-    { n: '02', title: "Freshers Week '23", meta: 'Sep 2023 · 500 cap. Main Hall', desc: 'Official opening night for the university freshers event.' },
-    { n: '03', title: 'Underground Sessions Vol. 3', meta: 'Jun 2023 · Mixcloud', desc: '90-minute featured mix. 4,500+ plays to date.' },
-    { n: '04', title: 'Rooftop Series', meta: 'Aug 2023 · Four Sundays', desc: 'Back-to-back summer afternoon sets. Intimate crowd, heavy energy.' },
+    { n: '01', title: 'Rock Fm 98.9', meta: '2026 · 10000 listeners', desc: '3-hour deep house b2b set. Sold out 48 hours after announcement.' },
+    { n: '02', title: "Crest hotel", meta: '2026 · 100+ attendees', desc: 'Official opening night for the university freshers event.' },
+    { n: '03', title: 'Elim suite', meta: '2024', desc: '90-minute featured mix. 4,500+ plays to date.' },
+    { n: '04', title: 'C-vibes lounge ', meta: '2025', desc: 'Back-to-back summer afternoon sets. Intimate crowd, heavy energy.' },
   ],
   dev: [
     { n: '01', title: 'CampusConnect', meta: '2025 · React Native + Firebase', desc: 'Student events app with 200+ active users across campus.' },
@@ -305,7 +305,7 @@ export default function Home() {
         <section id="work" className="px-6 lg:px-14 pt-24 pb-10 max-w-5xl mx-auto">
           <div className="flex items-baseline justify-between mb-2 border-b pb-5" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
             <h2 className="font-extrabold text-sm tracking-[0.2em] uppercase text-white/40" style={{ fontFamily: "'DM Mono', monospace" }}>
-              — {cfg.workLabel}
+              {cfg.workLabel}
             </h2>
             <span className="text-xs text-white/20" style={{ fontFamily: "'DM Mono', monospace" }}>
               click to expand
@@ -345,15 +345,15 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-start">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] mb-4 text-white/30" style={{ fontFamily: "'DM Mono', monospace" }}>
-                — About
+                About
               </p>
               <h2 className="font-extrabold text-4xl lg:text-5xl text-white mb-6" style={{ fontFamily: "'Syne', sans-serif" }}>
                 DJ Solex
               </h2>
               <p className="text-white/50 leading-loose text-sm">
-                Solomon Caleb. Jos based. Final-year Software Engineering student by day, DJ by night, and the person you call when your screen shatters. Three disciplines — one mindset:{' '}
+                I'm someone who thrives at the intersection of technology and creativity. By day, I immerse myself in the world of Computer Science, building websites and solving technical problems. Outside of tech, I mix beats and set the vibe as a disc jockey. Whether I'm writing clean code or curating the perfect playlist.{' '}
                 <span className="transition-colors duration-500" style={{ color: cfg.accent }}>
-                  get it done properly.
+                  I bring high energy, focus, and a unique perspective to everything I do.
                 </span>
               </p>
             </div>
@@ -378,7 +378,7 @@ export default function Home() {
         {/* ── EDUCATION ── */}
         <section id="education" className="px-6 lg:px-14 py-24 border-t max-w-5xl mx-auto" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
           <p className="text-xs font-bold uppercase tracking-[0.2em] mb-12 text-white/30" style={{ fontFamily: "'DM Mono', monospace" }}>
-            — Education & Certs
+            Education & Certs
           </p>
 
           <div className="space-y-0">
@@ -418,7 +418,7 @@ export default function Home() {
         <section id="contact" className="px-6 lg:px-14 py-24 border-t" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
           <div className="max-w-5xl mx-auto">
             <p className="text-xs font-bold uppercase tracking-[0.2em] mb-8 text-white/30" style={{ fontFamily: "'DM Mono', monospace" }}>
-              — Get in touch
+              Get in touch
             </p>
 
             <h2
