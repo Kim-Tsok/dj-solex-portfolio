@@ -8,30 +8,32 @@ interface ExperienceProps {
 
 const experienceContent = {
   dj: {
-    title: 'SETS & EVENTS',
+    title: 'SETS & VENUES',
     items: [
-      { name: 'Warehouse Noir', date: 'Mar 2024', attendees: '200 attendees' },
-      { name: "Freshers Week '23", date: 'Sep 2023', attendees: '500 cap. Main Hall' },
-      { name: 'Underground Sessions Vol. 3', date: 'Jun 2023', attendees: 'Mixcloud' },
-      { name: 'Rooftop Series', date: 'Aug 2023', attendees: 'Four Sundays' },
+      { name: 'Rock FM 98.9', date: 'Radio', attendees: 'Jos' },
+      { name: 'Crest Hotel', date: 'Live event', attendees: 'Event DJ' },
+      { name: 'Elim Suite', date: 'Live event', attendees: 'Event DJ' },
+      { name: 'Spoons Sensation', date: 'Live event', attendees: 'Club & lounge' },
+      { name: 'Kings and Queens', date: 'Live event', attendees: 'Event DJ' },
+      { name: 'C-Vibes Lounge', date: 'Live event', attendees: 'Lounge sets' },
     ],
   },
   developer: {
     title: 'PROJECTS',
     items: [
-      { name: 'CampusConnect', tech: 'React Native + Firebase', year: '2025' },
-      { name: 'SmartBudget', tech: 'Django + React', year: '2024' },
-      { name: 'AlgoLens', tech: 'Python + D3.js', year: '2024' },
-      { name: 'DistribuTask', tech: 'Java + Kubernetes', year: '2024-25' },
+      { name: 'Deejay Solex Site', tech: 'Live on Vercel', year: '2025' },
+      { name: "Ritty's Palace", tech: 'Live on Vercel', year: '2025' },
+      { name: 'More on GitHub', tech: 'github.com/djsolex8-art', year: '—' },
     ],
   },
   technician: {
-    title: 'SERVICES',
+    title: 'REPAIR CASES',
     items: [
-      { name: 'Screen Replacement', devices: 'iOS & Android · OEM parts' },
-      { name: 'Data Recovery', devices: 'HDD / SSD / NAND' },
-      { name: 'Laptop Diagnostics', devices: 'Windows · macOS · Linux' },
-      { name: 'Battery & Port Repair', devices: 'Micro-soldering' },
+      { name: 'Calibrator Separation from Screen', devices: 'Display repair' },
+      { name: 'Bricked Phone Recovery', devices: 'Firmware / flashing' },
+      { name: 'Lock Screen Bypass', devices: 'Software repair' },
+      { name: 'Faulty Network Card', devices: 'Hardware diagnostics' },
+      { name: 'System Installation & Maintenance', devices: 'PC services' },
     ],
   },
 }

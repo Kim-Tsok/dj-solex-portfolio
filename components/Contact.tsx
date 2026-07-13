@@ -9,32 +9,44 @@ interface ContactProps {
 const contactContent = {
   dj: {
     heading: 'Book the set.',
-    subtext: 'Available for bookings across UK & EU. Fast response guaranteed.',
+    subtext: 'Available for bookings in Jos and beyond. Fast response on WhatsApp.',
     links: [
       { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
-      { label: 'WhatsApp', href: 'https://wa.me/08139438889' },
+      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
       { label: 'Mixcloud', href: 'https://www.mixcloud.com/DeejaySolex/' },
     ],
   },
   developer: {
     heading: 'Build together.',
-    subtext: 'Open to grad roles, freelance, and exciting projects. Let&apos;s connect.',
+    subtext: 'Open to freelance and project work. Let&apos;s connect.',
     links: [
       { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
       { label: 'GitHub', href: 'https://github.com/djsolex8-art' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
+      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
     ],
   },
   technician: {
     heading: 'Fix it today.',
-    subtext: 'Same-day repair in jOS. Quick quote. Honest pricing.',
+    subtext: 'Phone repairs, flashing, and system work in Jos. Quick quote via WhatsApp.',
     links: [
       { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
-      { label: 'WhatsApp', href: 'https://wa.me/08139438889' },
+      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
     ],
   },
 }
+
+const socialLinks = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
+  { label: 'Instagram', href: 'https://instagram.com/officialdjsolex24' },
+  { label: 'Facebook', href: 'https://www.facebook.com/solomon.caleb1' },
+  { label: 'TikTok', href: 'https://tiktok.com/@deejaysolex24' },
+  { label: 'X', href: 'https://twitter.com/djsolex24' },
+  { label: 'Snapchat', href: 'https://snapchat.com/add/djsolex24' },
+  { label: 'Mixcloud', href: 'https://www.mixcloud.com/DeejaySolex/' },
+  { label: 'GitHub', href: 'https://github.com/djsolex8-art' },
+]
 
 export default function Contact({ role }: ContactProps) {
   const content = contactContent[role]
@@ -72,23 +84,22 @@ export default function Contact({ role }: ContactProps) {
         </div>
 
         <div className="mt-20 pt-12 border-t border-slate-800">
-          <div className="flex justify-between items-center">
+          <div className="flex flex-col gap-6 sm:flex-row sm:justify-between sm:items-center">
             <div className="text-sm text-gray-500">
-              © 2025 Akim Kone · Manchester, UK
+              © 2025 DJ Solex · Jos, Nigeria
             </div>
-            <div className="flex gap-6 text-sm text-gray-500">
-              <a href="https://instagram.com/officialdjsolex24" className="hover:text-white transition-colors">
-                Instagram
-              </a>
-              <a href="https://twitter.com/djsolex24" className="hover:text-white transition-colors">
-                X
-              </a>
-              <a href="https://www.facebook.com/solomon.caleb1" className="hover:text-white transition-colors">
-                Facebook
-              </a>
-              <a href="https://www.mixcloud.com/DeejaySolex/" className="hover:text-white transition-colors">
-                Mixcloud
-              </a>
+            <div className="flex flex-wrap gap-6 text-sm text-gray-500">
+              {socialLinks.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  {social.label}
+                </a>
+              ))}
             </div>
           </div>
         </div>

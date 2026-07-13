@@ -18,7 +18,7 @@ const heroContent = {
   developer: {
     tagline: ' ',
     headline: 'I build\nsystems\nthat\nactually\nwork.',
-    subtext: 'Final-year Software Engineering student. Full-stack. Problem-driven.',
+    subtext: 'Diploma in Computer Software Engineering. Web developer. Problem-driven.',
     buttonText: 'VIEW PROJECTS →',
     color: 'text-green-400',
     bgColor: 'from-green-950/40',

@@ -11,7 +11,7 @@ const aboutContent = {
     text: "I'm someone who thrives at the intersection of technology and creativity. By day, I immerse myself in the world of Computer Science, building websites and solving technical problems. Outside of tech, I mix beats and set the vibe as a disc jockey. Whether I'm writing clean code or curating the perfect playlist, I bring high energy, focus, and a unique perspective to everything I do.",
     meta: [
       { label: 'LOCATION', value: 'Jos, Nigeria' },
-      { label: 'CURRENTLY', value: 'ATBU' },
+      { label: 'CURRENTLY', value: 'Software Engineering · DJ · Tech' },
       { label: 'OPEN TO', value: 'Bookings · Collabs' },
     ],
   },
@@ -19,15 +19,15 @@ const aboutContent = {
     text: "I'm someone who thrives at the intersection of technology and creativity. By day, I immerse myself in the world of Computer Science, building websites and solving technical problems. Outside of tech, I mix beats and set the vibe as a disc jockey. Whether I'm writing clean code or curating the perfect playlist, I bring high energy, focus, and a unique perspective to everything I do.",
     meta: [
       { label: 'LOCATION', value: 'Jos, Nigeria' },
-      { label: 'CURRENTLY', value: 'ATBU' },
-      { label: 'OPEN TO', value: 'Grad roles · Freelance' },
+      { label: 'CURRENTLY', value: 'Software Engineering · DJ · Tech' },
+      { label: 'OPEN TO', value: 'Freelance · Projects' },
     ],
   },
   technician: {
     text: "I'm someone who thrives at the intersection of technology and creativity. By day, I immerse myself in the world of Computer Science, building websites and solving technical problems. Outside of tech, I mix beats and set the vibe as a disc jockey. Whether I'm writing clean code or curating the perfect playlist, I bring high energy, focus, and a unique perspective to everything I do.",
     meta: [
       { label: 'LOCATION', value: 'Jos, Nigeria' },
-      { label: 'CURRENTLY', value: 'ATBU' },
+      { label: 'CURRENTLY', value: 'Software Engineering · DJ · Tech' },
       { label: 'OPEN TO', value: 'Repair enquiries · Quotes' },
     ],
   },

@@ -9,94 +9,65 @@ interface ProjectsProps {
 const projectContent = {
   dj: {
     title: 'MIXES & RELEASES',
-    text: 'Curated mixes across all my genres. Stream, download, or listen on the go.',
+    text: 'Mixes coming soon on Mixcloud. Follow the profile for previews when they drop.',
     items: [
       {
         num: '01',
-        name: 'Afrobeats Energy Mix',
-        platform: 'Mixcloud',
-      },
-      {
-        num: '02',
-        name: 'Deep House Sessions',
-        platform: 'Mixcloud',
-      },
-      {
-        num: '03',
-        name: 'Amapiano Vibes',
-        platform: 'Mixcloud',
-      },
-      {
-        num: '04',
-        name: 'Hip-Hop Underground',
-        platform: 'Mixcloud',
-      },
-      {
-        num: '05',
-        name: 'Gospel & Soul',
-        platform: 'Mixcloud',
+        name: 'Mixcloud Profile',
+        platform: 'mixcloud.com/DeejaySolex',
+        link: 'https://www.mixcloud.com/DeejaySolex/',
       },
     ],
   },
   developer: {
     title: 'PROJECTS',
-    text: 'Full-stack applications. Live demos and source code available.',
+    text: 'Live sites and open-source work. Demos and repos linked below.',
     items: [
       {
         num: '01',
-        name: 'CampusConnect',
+        name: 'Deejay Solex Site',
         link: 'https://deejay-solex-site.vercel.app/',
       },
       {
         num: '02',
-        name: 'SmartBudget',
+        name: "Ritty's Palace",
         link: 'https://rittys-palace.vercel.app/',
       },
       {
         num: '03',
-        name: 'AlgoLens',
-        link: 'github.com/djsolex8-art',
-      },
-      {
-        num: '04',
-        name: 'DistribuTask',
-        link: 'github.com/djsolex8-art',
-      },
-      {
-        num: '05',
         name: 'More on GitHub',
-        link: 'github.com/djsolex8-art',
+        link: 'https://github.com/djsolex8-art',
       },
     ],
   },
   technician: {
     title: 'CASE STUDIES',
-    text: 'Complex repairs brought back to life. Case histories available on request.',
+    text: 'Real repairs and diagnostics — from bricked phones to faulty hardware.',
     items: [
       {
         num: '01',
-        name: 'Screen Separation & Battery Replacement',
-        desc: 'iPhone 14 Pro',
+        name: 'Calibrator Separation from Screen',
+        desc: 'Display assembly repair',
       },
       {
         num: '02',
-        name: 'Bricked Android Device',
-        desc: 'Firmware recovery',
+        name: 'Bricked Phone Recovery',
+        desc: 'Firmware restoration',
       },
       {
         num: '03',
-        name: 'Locked Screen Bypass',
-        desc: 'Factory reset with data preservation',
+        name: 'Lock Screen Bypass',
+        desc: 'Access restored for owner',
       },
       {
         num: '04',
-        name: 'Network Card Failure',
-        desc: 'Diagnosed faulty hardware',
+        name: 'Faulty Network Card',
+        desc: 'Connectivity issue diagnosed',
       },
       {
         num: '05',
-        name: 'Water Damage Recovery',
-        desc: 'Corrosion removal & restart',
+        name: 'System Installation & Maintenance',
+        desc: 'Clean installs and ongoing PC care',
       },
     ],
   },
@@ -126,7 +97,19 @@ export default function Projects({ role }: ProjectsProps) {
                     {item.name}
                   </h4>
                   {role === 'dj' && 'platform' in item && (
-                    <p className="text-xs text-gray-500">{item.platform}</p>
+                    <>
+                      <p className="text-xs text-gray-500">{item.platform}</p>
+                      {'link' in item && item.link && (
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-blue-400 hover:text-blue-300"
+                        >
+                          → Follow on Mixcloud
+                        </a>
+                      )}
+                    </>
                   )}
                   {role === 'developer' && 'link' in item && (
                     <a

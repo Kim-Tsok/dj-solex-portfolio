@@ -16,8 +16,8 @@ const statsContent = {
     { number: '4+', label: 'YEARS CODING' },
   ],
   technician: [
-    { number: '4+', label: 'YEARS DJING' },
-    { number: '50+8', label: 'DEVICES FIXED' },
+    { number: '100+', label: 'DEVICES FIXED' },
+    { number: '4+', label: 'YEARS EXPERIENCE' },
   ],
 }
 

@@ -10,9 +10,9 @@ const educationContent = {
   dj: {
     items: [
       {
-        period: '2021-25',
-        title: 'BSc (Hons) Software Engineering',
-        subtitle: 'ATBU',
+        period: '—',
+        title: 'Diploma in Computer Software Engineering',
+        subtitle: 'Software Engineering',
         status: 'CURRENT',
       },
       {
@@ -25,9 +25,9 @@ const educationContent = {
   developer: {
     items: [
       {
-        period: '2021-25',
-        title: 'BSc (Hons) Software Engineering',
-        subtitle: 'ATBU',
+        period: '—',
+        title: 'Diploma in Computer Software Engineering',
+        subtitle: 'Software Engineering',
         status: 'CURRENT',
       },
       {
@@ -40,9 +40,9 @@ const educationContent = {
   technician: {
     items: [
       {
-        period: '2021-25',
-        title: 'BSc (Hons) Software Engineering',
-        subtitle: 'ATBU',
+        period: '—',
+        title: 'Diploma in Computer Software Engineering',
+        subtitle: 'Software Engineering',
         status: 'CURRENT',
       },
       {

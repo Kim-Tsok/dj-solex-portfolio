@@ -13,19 +13,18 @@ const P = {
     sub: 'Sound architect. Craft curator.',
     ctaLabel: 'Book a Set',
     availability: ' ',
-    ticker: ['AFROBEATS',
-    'AMAPIANO',
+    ticker: ['R&B',
     'POP',
-    'HIP HOP',
+    'HIP-HOP',
     'RAP',
-    'AFRO RAVE',
+    'GOSPEL',
+    'AFROBEATS',
+    'AMAPIANO',
+    'DANCEHALL',
     'MIXCLOUD',
     'LIVE SETS',
-    'GOSPEL',
-    'DANCEHALL',
-    'R&B',
-    'OLDSCHOOL',
-    'JAZZ'],
+    'BOOKINGS',
+    'COLLABS'],
     heroImg: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=1400&h=900&fit=crop&auto=format',
     workLabel: 'Sets & Events',
     contactLine: 'Book the set.',
@@ -35,16 +34,16 @@ const P = {
     accent: '#00D96A',
     bg: '#060e09',
     tagline: 'I build systems\nthat actually work.',
-    sub: 'Final-year Software Engineering student. Full-stack. Problem-driven.',
+    sub: 'Diploma in Computer Software Engineering. Web developer. Problem-driven.',
     ctaLabel: 'View Projects',
     availability: ' ',
     ticker: ['PYTHON',
-    'JAVA',
-    'C',
-    'DJANGO',
     'HTML',
     'CSS',
-    'MONGO DB',
+    'JAVASCRIPT',
+    'DJANGO',
+    'JAVA',
+    'MONGODB',
     'OPEN TO ROLES'],
     heroImg: 'https://images.unsplash.com/photo-1520583457224-aee11bad5112?w=1400&h=900&fit=crop&auto=format',
     workLabel: 'Projects',
@@ -58,17 +57,18 @@ const P = {
     sub: 'Phones, laptops, desktops. Fast turnaround. Honest pricing.',
     ctaLabel: 'Get a Quote',
     availability: ' ',
-    ticker: [    'WINDOWS',
+    ticker: ['SYSTEM INSTALLATION',
+    'SYSTEM MAINTENANCE',
+    'PHONE REPAIRS',
     'PHONE FLASHING',
-    'LAPTOP REPAIRS',
-    'BATTERY SWAP',
-    'PORT REPAIR',
     'SCREEN REPAIR',
-    'DATA RECOVERY',
-    'SOLDERING',
+    'BATTERY SWAP',
+    'LOCK SCREEN BYPASS',
+    'NETWORK DIAGNOSTICS',
+    'DJ SERVICES',
     'IOS',
     'ANDROID',
-    'PHONE REPEIRS'],
+    'WINDOWS'],
     heroImg: 'https://images.unsplash.com/photo-1550041473-d296a3a8a18a?w=1400&h=900&fit=crop&auto=format',
     workLabel: 'Services',
     contactLine: 'Fix it today.',
@@ -77,31 +77,41 @@ const P = {
 
 const WORK = {
   dj: [
-    { n: '01', title: 'Rock Fm 98.9', meta: '2026 · 10000 listeners', desc: '3-hour deep house b2b set. Sold out 48 hours after announcement.' },
-    { n: '02', title: "Crest hotel", meta: '2026 · 100+ attendees', desc: 'Official opening night for the university freshers event.' },
-    { n: '03', title: 'Elim suite', meta: '2024', desc: '90-minute featured mix. 4,500+ plays to date.' },
-    { n: '04', title: 'C-vibes lounge ', meta: '2025', desc: 'Back-to-back summer afternoon sets. Intimate crowd, heavy energy.' },
+    { n: '01', title: 'Rock FM 98.9', meta: 'Radio · Jos', desc: 'On-air sets spanning R&B, Afrobeats, Amapiano, and more.' },
+    { n: '02', title: 'Crest Hotel', meta: 'Live event', desc: 'Curated playlists and high-energy sets for guests and events.' },
+    { n: '03', title: 'Elim Suite', meta: 'Live event', desc: 'Full-night DJ coverage — reading the room and keeping the vibe right.' },
+    { n: '04', title: 'Spoons Sensation', meta: 'Live event', desc: 'Club and lounge sets across Hip-Hop, Dancehall, and Pop.' },
+    { n: '05', title: 'Kings and Queens', meta: 'Live event', desc: 'Event DJ sets built around crowd energy and genre-blended transitions.' },
+    { n: '06', title: 'C-Vibes Lounge', meta: 'Live event', desc: 'Lounge sessions with Gospel, R&B, and Afrobeats in the mix.' },
   ],
   dev: [
-    { n: '01', title: 'CampusConnect', meta: '2025 · React Native + Firebase', desc: 'Student events app with 200+ active users across campus.' },
-    { n: '02', title: 'SmartBudget', meta: '2024 · Django + React', desc: 'Personal finance tracker with AI-powered transaction categorisation.' },
-    { n: '03', title: 'AlgoLens', meta: '2024 · Python + D3.js', desc: 'Interactive algorithm visualiser — step-by-step, built for teaching.' },
-    { n: '04', title: 'DistribuTask', meta: '2024–25 · Java + Kubernetes', desc: 'Final-year project: distributed task scheduler with ML load balancing.' },
+    { n: '01', title: 'Deejay Solex Site', meta: 'Live site', desc: 'Personal DJ portfolio and booking site — built and deployed on Vercel.', link: 'https://deejay-solex-site.vercel.app/' },
+    { n: '02', title: "Ritty's Palace", meta: 'Live site', desc: 'Business website designed and built from scratch — live and deployed.', link: 'https://rittys-palace.vercel.app/' },
+    { n: '03', title: 'More on GitHub', meta: 'Open source', desc: 'Additional projects and code samples on my GitHub profile.', link: 'https://github.com/djsolex8-art' },
   ],
   tech: [
-    { n: '01', title: 'Screen Replacement', meta: 'iOS & Android · OEM parts', desc: 'Full display replacements with 90-day warranty. Same-day slots available.' },
-    { n: '02', title: 'Data Recovery', meta: 'HDD / SSD / NAND', desc: 'Files recovered from damaged, formatted, or dead storage. 85%+ success rate.' },
-    { n: '03', title: 'Laptop Diagnostics', meta: 'Windows · macOS · Linux', desc: 'Deep clean, thermal paste, full hardware check, OS reinstall.' },
-    { n: '04', title: 'Battery & Port Repair', meta: 'Micro-soldering', desc: 'Battery swaps and charging port micro-soldering for stubborn connections.' },
+    { n: '01', title: 'Calibrator Separation from Screen', meta: 'Display repair', desc: 'Separated a faulty calibrator from the screen without damaging the display assembly.' },
+    { n: '02', title: 'Bricked Phone Recovery', meta: 'Firmware / flashing', desc: 'Recovered a fully bricked device through flashing and firmware restoration.' },
+    { n: '03', title: 'Lock Screen Bypass', meta: 'Software repair', desc: 'Bypassed a locked screen and restored device access for the owner.' },
+    { n: '04', title: 'Faulty Network Card', meta: 'Hardware diagnostics', desc: 'Diagnosed intermittent connectivity down to a faulty network card.' },
+    { n: '05', title: 'System Installation & Maintenance', meta: 'PC services', desc: 'Clean OS installs, driver setup, and ongoing system maintenance for clients.' },
   ],
 };
 
 const CERTS = [
-  { year: '2021–25', title: 'BSc (Hons) Software Engineering', org: 'ATBU', flag: true },
-  { year: '2024', title: 'AWS Certified Cloud Practitioner', org: 'Amazon Web Services', flag: false },
-  { year: '2024', title: 'Google IT Support Professional', org: 'Google / Coursera', flag: false },
-  { year: '2023', title: 'Meta Front-End Developer', org: 'Meta / Coursera', flag: false },
-  { year: '2022', title: 'Rekordbox DJ Certified', org: 'Pioneer DJ', flag: false },
+  { year: '—', title: 'Diploma in Computer Software Engineering', org: 'Software Engineering', flag: true },
+  { year: '2024', title: 'HCIA-Cloud Computing V5.5', org: 'Huawei Certified Associate', flag: false },
+];
+
+const SOCIALS = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
+  { label: 'Instagram', href: 'https://instagram.com/officialdjsolex24' },
+  { label: 'Facebook', href: 'https://www.facebook.com/solomon.caleb1' },
+  { label: 'TikTok', href: 'https://tiktok.com/@deejaysolex24' },
+  { label: 'X', href: 'https://twitter.com/djsolex24' },
+  { label: 'Snapchat', href: 'https://snapchat.com/add/djsolex24' },
+  { label: 'Mixcloud', href: 'https://www.mixcloud.com/DeejaySolex/' },
+  { label: 'GitHub', href: 'https://github.com/djsolex8-art' },
 ];
 
 function Marquee({ items, accent }: { items: string[]; accent: string }) {
@@ -129,7 +139,7 @@ function WorkRow({
   accent,
   accentRgb,
 }: {
-  item: { n: string; title: string; meta: string; desc: string };
+  item: { n: string; title: string; meta: string; desc: string; link?: string };
   accent: string;
   accentRgb: string;
 }) {
@@ -163,6 +173,18 @@ function WorkRow({
       {open && (
         <div className="pb-5 pl-14">
           <p className="text-white/50 text-sm leading-relaxed max-w-xl">{item.desc}</p>
+          {'link' in item && item.link && (
+            <a
+              href={item.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-xs mt-3 hover:underline"
+              style={{ fontFamily: "'DM Mono', monospace", color: accent }}
+              onClick={(e) => e.stopPropagation()}
+            >
+              View project ↗
+            </a>
+          )}
           <p className="text-xs mt-2 md:hidden" style={{ fontFamily: "'DM Mono', monospace", color: accent }}>
             {item.meta}
           </p>
@@ -359,10 +381,11 @@ export default function Home() {
             </div>
             <div className="space-y-4 pt-2 lg:pt-14">
               {[
-                ['Currently', 'ATBU'],
+                ['Currently', 'Software Engineering · DJ · Tech'],
                 ['Location', 'Jos, Nigeria'],
-                ['Open to', persona === 'dj' ? 'Bookings · Collabs' : persona === 'dev' ? 'Grad roles · Freelance' : 'Repair enquiries · Quotes'],
-                ['Contact', 'djsolex8@gmail.com'],
+                ['Open to', persona === 'dj' ? 'Bookings · Collabs' : persona === 'dev' ? 'Freelance · Projects' : 'Repair enquiries · Quotes'],
+                ['Email', 'djsolex8@gmail.com'],
+                ['WhatsApp', '+234 813 943 8889'],
               ].map(([label, value]) => (
                 <div key={label} className="flex gap-6 border-b pb-4" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
                   <span className="text-xs text-white/25 w-20 shrink-0 pt-0.5 uppercase tracking-wider" style={{ fontFamily: "'DM Mono', monospace" }}>
@@ -428,17 +451,28 @@ export default function Home() {
               {cfg.contactLine}
             </h2>
 
-            <div className="flex flex-col sm:flex-row gap-4 border-t pt-10" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4 border-t pt-10" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
               <a
                 href="mailto:djsolex8@gmail.com"
                 className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border transition-all duration-200 hover:text-white hover:border-white/40 text-white/50"
                 style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
               >
-                djsolex8@gmail.com ↗
+                Email ↗
+              </a>
+              <a
+                href="https://wa.me/2348139438889"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border text-white/50 hover:text-white hover:border-white/40 transition-all duration-200"
+                style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
+              >
+                WhatsApp ↗
               </a>
               {persona === 'dev' && (
                 <a
-                  href="https://github.com"
+                  href="https://github.com/djsolex8-art"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border text-white/50 hover:text-white hover:border-white/40 transition-all duration-200"
                   style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
                 >
@@ -448,13 +482,45 @@ export default function Home() {
               {persona === 'dj' && (
                 <a
                   href="https://www.mixcloud.com/DeejaySolex/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border text-white/50 hover:text-white hover:border-white/40 transition-all duration-200"
                   style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
                 >
                   Mixcloud ↗
                 </a>
               )}
+              {(persona === 'dev' || persona === 'tech') && (
+                <a
+                  href="https://www.linkedin.com/in/solomon-caleb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-sm tracking-wide uppercase px-6 py-3.5 border text-white/50 hover:text-white hover:border-white/40 transition-all duration-200"
+                  style={{ fontFamily: "'Syne', sans-serif", borderColor: 'rgba(255,255,255,0.15)' }}
+                >
+                  LinkedIn ↗
+                </a>
+              )}
             </div>
+
+            <div className="flex flex-wrap gap-x-6 gap-y-3 mt-12 pt-8 border-t" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
+              {SOCIALS.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs uppercase tracking-widest text-white/30 hover:text-white/70 transition-colors"
+                  style={{ fontFamily: "'DM Mono', monospace" }}
+                >
+                  {social.label}
+                </a>
+              ))}
+            </div>
+
+            <p className="text-xs text-white/20 mt-12" style={{ fontFamily: "'DM Mono', monospace" }}>
+              © 2025 DJ Solex · Jos, Nigeria
+            </p>
           </div>
         </section>
       </div>
