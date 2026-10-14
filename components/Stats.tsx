@@ -1,56 +1,27 @@
-'use client'
+import { P, STATS, type Persona } from "@/lib/content";
 
-type Role = 'dj' | 'developer' | 'technician'
-
-interface StatsProps {
-  role: Role
-}
-
-const statsContent = {
-  dj: [
-    { number: '4+', label: 'YEARS DJING' },
-    { number: '50+', label: 'EVENTS & COLLABS' },
-  ],
-  developer: [
-    { number: '50+', label: 'PROJECTS' },
-    { number: '4+', label: 'YEARS CODING' },
-  ],
-  technician: [
-    { number: '100+', label: 'DEVICES FIXED' },
-    { number: '4+', label: 'YEARS EXPERIENCE' },
-  ],
-}
-
-export default function Stats({ role }: StatsProps) {
-  const stats = statsContent[role]
-
+export default function Stats({ persona }: { persona: Persona }) {
+  const cfg = P[persona];
   return (
-    <section className="py-20 border-t border-slate-800">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-3 gap-8">
-          {stats.map((stat, i) => (
-            <div
-              key={i}
-              className="text-center p-8 rounded-lg border border-slate-800 hover:border-slate-700 transition-colors"
+    <section className="px-4 sm:px-6 lg:px-14 py-12 sm:py-20 max-w-5xl mx-auto border-t border-white/[0.06] w-full">
+      <dl className="grid grid-cols-1 sm:grid-cols-3 border border-white/[0.07]">
+        {STATS[persona].map((s) => (
+          <div
+            key={`${persona}-${s.label}`}
+            className="p-6 sm:p-8 border-b sm:border-b-0 sm:border-r border-white/[0.07] last:border-b-0 sm:last:border-r-0 flex flex-col-reverse animate-fade-up"
+          >
+            <dt className="font-mono text-xs text-white/40 uppercase tracking-widest">
+              {s.label}
+            </dt>
+            <dd
+              className="font-display font-extrabold leading-none mb-2 transition-colors duration-500"
+              style={{ fontSize: "clamp(2.5rem, 12vw, 5rem)", color: cfg.accent }}
             >
-              <div
-                className={`text-5xl font-black mb-2 ${
-                  role === 'dj'
-                    ? 'text-blue-400'
-                    : role === 'developer'
-                      ? 'text-green-400'
-                      : 'text-orange-400'
-                }`}
-              >
-                {stat.number}
-              </div>
-              <div className="text-xs text-gray-500 uppercase tracking-widest">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+              {s.n}
+            </dd>
+          </div>
+        ))}
+      </dl>
     </section>
-  )
+  );
 }

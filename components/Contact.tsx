@@ -1,109 +1,70 @@
-'use client'
+import { EMAIL, P, SOCIALS, WHATSAPP_NUMBER, type Persona } from "@/lib/content";
 
-type Role = 'dj' | 'developer' | 'technician'
+const btnCls =
+  "font-display font-bold text-xs sm:text-sm tracking-wide uppercase px-4 sm:px-6 py-3 sm:py-3.5 border border-white/15 text-white/55 hover:text-white hover:border-white/40 transition-all duration-200 text-center";
 
-interface ContactProps {
-  role: Role
-}
-
-const contactContent = {
-  dj: {
-    heading: 'Book the set.',
-    subtext: 'Available for bookings in Jos and beyond. Fast response on WhatsApp.',
-    links: [
-      { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
-      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
-      { label: 'Mixcloud', href: 'https://www.mixcloud.com/DeejaySolex/' },
-    ],
-  },
-  developer: {
-    heading: 'Build together.',
-    subtext: 'Open to freelance and project work. Let&apos;s connect.',
-    links: [
-      { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
-      { label: 'GitHub', href: 'https://github.com/djsolex8-art' },
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
-      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
-    ],
-  },
-  technician: {
-    heading: 'Fix it today.',
-    subtext: 'Phone repairs, flashing, and system work in Jos. Quick quote via WhatsApp.',
-    links: [
-      { label: 'Email', href: 'mailto:djsolex8@gmail.com' },
-      { label: 'WhatsApp', href: 'https://wa.me/2348139438889' },
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
-    ],
-  },
-}
-
-const socialLinks = [
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/solomon-caleb' },
-  { label: 'Instagram', href: 'https://instagram.com/officialdjsolex24' },
-  { label: 'Facebook', href: 'https://www.facebook.com/solomon.caleb1' },
-  { label: 'TikTok', href: 'https://tiktok.com/@deejaysolex24' },
-  { label: 'X', href: 'https://twitter.com/djsolex24' },
-  { label: 'Snapchat', href: 'https://snapchat.com/add/djsolex24' },
-  { label: 'Mixcloud', href: 'https://www.mixcloud.com/DeejaySolex/' },
-  { label: 'GitHub', href: 'https://github.com/djsolex8-art' },
-]
-
-export default function Contact({ role }: ContactProps) {
-  const content = contactContent[role]
+export default function Contact({ persona }: { persona: Persona }) {
+  const cfg = P[persona];
+  const links = [
+    { label: "Email", href: `mailto:${EMAIL}` },
+    { label: "WhatsApp", href: `https://wa.me/${WHATSAPP_NUMBER}` },
+    persona === "dj" && { label: "Mixcloud", href: "https://www.mixcloud.com/DeejaySolex/" },
+    persona === "dev" && { label: "GitHub", href: "https://github.com/djsolex8-art" },
+    persona !== "dj" && { label: "LinkedIn", href: "https://www.linkedin.com/in/solomon-caleb" },
+  ].filter(Boolean) as { label: string; href: string }[];
 
   return (
-    <section className="py-20 border-t border-slate-800">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-sm text-gray-500 uppercase tracking-widest mb-12">
-          — GET IN TOUCH
-        </div>
+    <footer
+      id="contact"
+      className="px-4 sm:px-6 lg:px-14 py-16 sm:py-24 border-t border-white/[0.06] w-full overflow-hidden scroll-mt-28 lg:scroll-mt-20"
+    >
+      <div className="max-w-5xl mx-auto">
+        <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] mb-6 sm:mb-8 text-white/30">
+          Get in touch
+        </p>
 
-        <div className="max-w-3xl">
-          <h2 className="text-6xl font-black mb-4 text-white">{content.heading}</h2>
-          <p className="text-lg text-gray-300 mb-12">{content.subtext}</p>
+        <h2
+          className="font-display font-extrabold leading-[0.95] sm:leading-[0.9] tracking-tight mb-8 sm:mb-12 transition-colors duration-500 break-words"
+          style={{ fontSize: "clamp(2.5rem, 12vw, 8.75rem)", color: cfg.accent }}
+        >
+          {cfg.contactLine}
+        </h2>
 
-          <div className="flex flex-wrap gap-4">
-            {content.links.map((link, i) => (
+        <div className="grid grid-cols-2 sm:flex sm:flex-row sm:flex-wrap gap-3 sm:gap-4 border-t border-white/[0.07] pt-8 sm:pt-10">
+          {links.map((l) => {
+            const external = !l.href.startsWith("mailto");
+            return (
               <a
-                key={i}
-                href={link.href}
-                target={link.href.startsWith('mailto') ? undefined : '_blank'}
-                rel={link.href.startsWith('mailto') ? undefined : 'noopener noreferrer'}
-                className={`px-6 py-3 rounded font-bold uppercase tracking-wide transition-all border ${
-                  role === 'dj'
-                    ? 'border-blue-600 text-blue-400 hover:bg-blue-950'
-                    : role === 'developer'
-                      ? 'border-green-500 text-green-400 hover:bg-green-950'
-                      : 'border-orange-500 text-orange-400 hover:bg-orange-950'
-                }`}
+                key={l.label}
+                href={l.href}
+                target={external ? "_blank" : undefined}
+                rel={external ? "noopener noreferrer" : undefined}
+                className={btnCls}
               >
-                {link.label} →
+                {l.label} ↗
               </a>
-            ))}
-          </div>
+            );
+          })}
         </div>
 
-        <div className="mt-20 pt-12 border-t border-slate-800">
-          <div className="flex flex-col gap-6 sm:flex-row sm:justify-between sm:items-center">
-            <div className="text-sm text-gray-500">
-              © 2025 DJ Solex · Jos, Nigeria
-            </div>
-            <div className="flex flex-wrap gap-6 text-sm text-gray-500">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-white transition-colors"
-                >
-                  {social.label}
-                </a>
-              ))}
-            </div>
-          </div>
+        <div className="flex flex-wrap gap-x-4 sm:gap-x-6 gap-y-3 mt-10 sm:mt-12 pt-8 border-t border-white/[0.07]">
+          {SOCIALS.map((social) => (
+            <a
+              key={social.label}
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-[10px] sm:text-xs uppercase tracking-widest text-white/35 hover:text-white/75 transition-colors"
+            >
+              {social.label}
+            </a>
+          ))}
         </div>
+
+        <p className="font-mono text-xs text-white/25 mt-12">
+          © {new Date().getFullYear()} DJ Solex · Jos, Nigeria
+        </p>
       </div>
-    </section>
-  )
+    </footer>
+  );
 }

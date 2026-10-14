@@ -1,86 +1,48 @@
-'use client'
+import { CERTS, P, type Persona } from "@/lib/content";
 
-type Role = 'dj' | 'developer' | 'technician'
-
-interface EducationProps {
-  role: Role
-}
-
-const educationContent = {
-  dj: {
-    items: [
-      {
-        period: '—',
-        title: 'Diploma in Computer Software Engineering',
-        subtitle: 'Software Engineering',
-        status: 'CURRENT',
-      },
-      {
-        period: '2024',
-        title: 'HCIA-Cloud Computing V5.5',
-        subtitle: 'Huawei Certified Associate',
-      },
-    ],
-  },
-  developer: {
-    items: [
-      {
-        period: '—',
-        title: 'Diploma in Computer Software Engineering',
-        subtitle: 'Software Engineering',
-        status: 'CURRENT',
-      },
-      {
-        period: '2024',
-        title: 'HCIA-Cloud Computing V5.5',
-        subtitle: 'Huawei Certified Associate',
-      },
-    ],
-  },
-  technician: {
-    items: [
-      {
-        period: '—',
-        title: 'Diploma in Computer Software Engineering',
-        subtitle: 'Software Engineering',
-        status: 'CURRENT',
-      },
-      {
-        period: '2024',
-        title: 'HCIA-Cloud Computing V5.5',
-        subtitle: 'Huawei Certified Associate',
-      },
-    ],
-  },
-}
-
-export default function Education({ role }: EducationProps) {
-  const content = educationContent[role]
-
+export default function Education({ persona }: { persona: Persona }) {
+  const cfg = P[persona];
   return (
-    <section className="py-20 border-t border-slate-800">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-sm text-gray-500 uppercase tracking-widest mb-12">
-        EDUCATION & CERTS
-        </div>
+    <section
+      id="education"
+      className="px-4 sm:px-6 lg:px-14 py-16 sm:py-24 border-t border-white/[0.06] max-w-5xl mx-auto w-full"
+    >
+      <h2 className="font-mono text-xs font-bold uppercase tracking-[0.2em] mb-12 text-white/30">
+        Education &amp; Certs
+      </h2>
 
-        <div className="space-y-8">
-          {content.items.map((item, i) => (
-            <div key={i} className="flex gap-8">
-              <div className="text-blue-400 font-mono text-sm min-w-24">{item.period}</div>
-              <div className="flex-1 border-l border-slate-700 pl-8">
-                <h4 className="text-white font-semibold mb-1">{item.title}</h4>
-                <p className="text-gray-500 text-sm">{item.subtitle}</p>
-                {item.status && (
-                  <span className="inline-block mt-2 text-xs text-blue-400 font-mono uppercase tracking-wider">
-                    {item.status}
+      <ul>
+        {CERTS.map((cert) => (
+          <li
+            key={cert.title}
+            className="flex flex-col sm:grid sm:grid-cols-[72px_1fr] gap-2 sm:gap-6 sm:items-baseline border-b border-white/[0.07] py-5"
+          >
+            <span
+              className="font-mono text-xs tabular-nums transition-colors duration-500"
+              style={{ color: cert.flag ? cfg.accent : "rgba(255,255,255,0.25)" }}
+            >
+              {cert.year}
+            </span>
+            <div className="min-w-0">
+              <p className="font-display font-bold text-sm sm:text-base text-white break-words">
+                {cert.title}
+                {cert.flag && (
+                  <span
+                    className="font-mono ml-2 text-[10px] font-bold uppercase tracking-widest align-middle px-1.5 py-0.5 rounded-sm whitespace-nowrap"
+                    style={{
+                      backgroundColor: `rgba(${cfg.accentRgb},0.15)`,
+                      color: cfg.accent,
+                    }}
+                  >
+                    Current
                   </span>
                 )}
-              </div>
+              </p>
+              <p className="text-xs text-white/35 mt-0.5">{cert.org}</p>
             </div>
-          ))}
-        </div>
-      </div>
+          </li>
+        ))}
+      </ul>
     </section>
-  )
+  );
 }
